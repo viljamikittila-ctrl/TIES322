@@ -1,0 +1,7 @@
+17.11.2026 15:00-16:30 = 1,5h
+
+Containerlabin asennus Windowsille ja sen toimintaan tutustuminen
+
+14.12.2026 12:30-14:30 = 2h
+
+Tekoälyn kanssa tehty tietoverkko, jossa 10 reititintä ja rip ja ospf käytössä.
